@@ -1,0 +1,4 @@
+.cart-nav-link { display: inline-flex; align-items: center; gap: 6px; color: inherit; font-size: inherit; font-weight: 700; white-space: nowrap; }
+.cart-nav-link:hover { color: #f97316; }
+.cart-nav-link svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; }
+.cart-nav-count { min-width: 20px; height: 20px; padding: 0 5px; display: inline-grid; place-items: center; border-radius: 999px; background: #f97316; color: #fff; font-size: 11px; font-weight: 800; }
